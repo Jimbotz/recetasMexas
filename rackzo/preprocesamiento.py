@@ -105,6 +105,7 @@ for c in sorted(df["cluster"].unique()):
 # ======================
 # 9 Graficar clusters
 # ======================
+
 # Agregar coordenadas UMAP al DataFrame
 df["umap_x"] = umap_embeddings[:, 0]
 df["umap_y"] = umap_embeddings[:, 1]
